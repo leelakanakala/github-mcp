@@ -6,7 +6,7 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "github-mcp-server",
 	"main": "src/index.ts",
-	"account_id": "d2b46b90090c5d9e61032bd23fd3f1c5",
+	"account_id": "your_cloudflare_account_id",
 	"compatibility_date": "2025-03-10",
 	"compatibility_flags": [
 		"nodejs_compat"
@@ -39,8 +39,7 @@
 	"kv_namespaces": [
 		{
 			"binding": "OAUTH_KV",
-			"id": "a69f57daf4544da5bfced92bfc39948f",
-			"remote": true
+			"id": "your_kv_namespace_id"
 		}
 	],
 	/**
